@@ -1,0 +1,30 @@
+## .NET
+bin/
+obj/
+*.user
+*.suo
+*.cache
+*.dll
+*.exe
+*.pdb
+*.ilk
+*.exp
+packages/
+*.nupkg
+
+## IDE
+.vs/
+.vscode/
+.idea/
+*.swp
+*.sln.docstates
+
+## OS
+Thumbs.db
+.DS_Store
+Desktop.ini
+
+## Build output
+publish/
+TestResults/
+*.trx
